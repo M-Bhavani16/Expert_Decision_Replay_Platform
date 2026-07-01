@@ -1,3 +1,4 @@
+
 <h1 align="center">🧠 Expert Decision Replay Platform</h1>
 
 <p align="center">
@@ -12,6 +13,12 @@ A platform to manage organizational decisions from creation to approval while pr
 </p>
 
 ---
+
+## 🚧 Project Status
+
+Currently under development.  
+Estimated completion timeline: 2 months.
+
 ---
 
 ## 📖 About the Project
@@ -53,19 +60,19 @@ The **Expert Decision Replay Platform** solves this problem by storing every dec
 Create Decision
        │
        ▼
- Add Alternatives
+Add Alternatives
        │
        ▼
- Team Discussion
+Team Discussion
        │
        ▼
- Review Process
+Review Process
        │
        ▼
- Manager Approval
+Manager Approval
        │
        ▼
- Store in Knowledge Repository
+Store in Knowledge Repository
 ```
 
 ---
@@ -140,33 +147,25 @@ Create Decision
       │ HTTPS/SSL • Monitoring • Backup           │
       └───────────────────────────────────────────┘
 ```
+
 ---
 
 ## 🚀 Getting Started
 
 ### Clone the repository
-
 ```bash
 git clone https://github.com/your-username/expert-decision-replay-platform.git
 cd expert-decision-replay-platform
 ```
 
 ### Install dependencies
-
 ```bash
 pip install -r requirements.txt
 ```
 
 ### Run the server
-
 ```bash
 uvicorn main:app --reload
-```
-
-The application will be available at:
-
-```
-http://127.0.0.1:8000
 ```
 
 ---
@@ -181,16 +180,6 @@ http://127.0.0.1:8000
 
 ---
 
-## 👨‍💻 Contributors
-
-Developed as part of the **Expert Decision Replay Platform** project.
-
----
 
 ## 📄 License
-
 This project is intended for educational and learning purposes.
-
----
-
-⭐ **If you like this project, don't forget to give it a star!**
