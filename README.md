@@ -7,7 +7,7 @@ A platform to manage organizational decisions from creation to approval while pr
 
 <p align="center">
   <img src="https://img.shields.io/badge/Python-3.x-green?style=flat-square" alt="Python">
-  <img src="https://img.shields.io/badge/FastAPI-Backend-blue?style=flat-square" alt="FastAPI">
+  <img src="https://img.shields.io/badge/FastAPI-Backend-purple?style=flat-square" alt="FastAPI">
   <img src="https://img.shields.io/badge/PostgreSQL-Database-red?style=flat-square" alt="PostgreSQL">
   <img src="https://img.shields.io/badge/Docker-Deployment-2496ED?style=flat-square" alt="Docker">
 </p>
